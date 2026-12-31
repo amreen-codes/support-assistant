@@ -41,3 +41,24 @@ The .env.local file contains secret API keys and sensitive credentials. If uploa
 ### Security Note
 
 The .env.local file is ignored by Git and should never be uploaded to the public GitHub repository.
+## Assignment 1.3
+
+### Chat Screen Testing
+
+**1. Waiting State:**
+
+While waiting for the API response, the screen displayed "Thinking..." and the Send button was disabled.
+
+**2. Error Handling:**
+
+When the API route returned HTTP 500, the screen displayed:
+
+"Something went wrong. Please try again."
+
+**3. Recovery Test:**
+
+After restoring the API route, I sent a new message. The assistant successfully replied with the new message.
+
+**4. Input Validation:**
+
+Empty messages were not allowed to be sent.
